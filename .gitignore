@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+env/
+.env
+
+# Streamlit
+.streamlit/
+
+# Voice Agent Specific
+output/*
+!output/.gitkeep
+temp_audio/
+
+# Models (Local Whisper models)
+~/.cache/huggingface/
+~/.cache/faster-whisper/
+
+# OS Specific
+.DS_Store
+Thumbs.db
